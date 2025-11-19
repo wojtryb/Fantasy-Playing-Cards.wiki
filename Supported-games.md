@@ -1,6 +1,6 @@
 ## Schotten Totten
 
-[**`Download PDF`**](LINK)
+[**`Download PDF`**](https://github.com/wojtryb/Fantasy-Playing-Cards/releases/latest)
 
 Author: [Reiner Knizia](https://en.wikipedia.org/wiki/Reiner_Knizia)
 <br>
