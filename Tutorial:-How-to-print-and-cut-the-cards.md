@@ -1,5 +1,3 @@
-# Tutorial: How to print and cut the cards
-
 In this guide I will share some of my experience related to manufacturing home-made cards. Note that I am no expert, and the final result will still be inferior to the cards printed by the specialized board game manufacturer.
 
 If you have any suggestions or questions, feel free to share them in [discussions](https://github.com/wojtryb/Fantasy-Playing-Cards/discussions).
