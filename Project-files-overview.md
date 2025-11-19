@@ -57,7 +57,7 @@ You can use `./to_pdf.sh` script I wrote to export multiple pages to `png` files
 
 For example, to export the pages with cards run:
 ```bash
-./to_pdf.sh ./pages/6_x_1-9/goblins.svg ./pages/6_x_1-9/kobolds.svg ./pages/6_x_1-9/nagas.svg ./pages/6_x_1-9/arachnae.svg ./pages/6_x_1-9/tieflings.svg ./pages/6_x_1-9/harpies.svg
+./to_pdf.sh ./pages/1-9/goblins.svg ./pages/1-9/kobolds.svg ./pages/1-9/nagas.svg ./pages/1-9/arachnae.svg ./pages/1-9/tieflings.svg ./pages/1-9/harpies.svg
 ```
 And to export promotional materials:
 ```bash
