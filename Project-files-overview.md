@@ -1,5 +1,3 @@
-# Project files overview
-
 This guide is meant to explain the project structure in case you want to edit the files, or you want to learn how to organize a similar project of yours. It assumes you have basic knowledge in graphic design (both raster and vector), but have no prior experience of working with github.
 
 ## What is github and why use them for a graphic design project
